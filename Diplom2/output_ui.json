@@ -1,0 +1,633 @@
+{
+  "demographics": {
+    "id": "demographics",
+    "title": "Demographics",
+    "layout": "two-column",
+    "fields": [
+      {
+        "key": "patientId",
+        "type": "text",
+        "label": "Patient ID",
+        "required": true
+      },
+      {
+        "key": "age",
+        "type": "number",
+        "label": "Age",
+        "required": true
+      },
+      {
+        "key": "sex",
+        "type": "select",
+        "label": "Sex",
+        "required": true,
+        "options": [
+          {
+            "value": "male",
+            "label": "Male"
+          },
+          {
+            "value": "female",
+            "label": "Female"
+          }
+        ]
+      },
+      {
+        "key": "studyId",
+        "type": "text",
+        "label": "Study ID",
+        "required": true
+      },
+      {
+        "key": "centerId",
+        "type": "text",
+        "label": "Center ID",
+        "required": true
+      }
+    ]
+  },
+  "inclusion_criteria": {
+    "id": "inclusion-criteria",
+    "title": "Inclusion Criteria",
+    "layout": "one-column",
+    "fields": [
+      {
+        "key": "newlyDiagnosedALAmyloidosis",
+        "type": "checkbox",
+        "label": "Newly diagnosed AL Amyloidosis",
+        "required": true
+      },
+      {
+        "key": "diagnosisConfirmed",
+        "type": "checkbox",
+        "label": "Diagnosis confirmed (biopsy or microscopy)",
+        "required": true
+      },
+      {
+        "key": "cardiacInvolvementPresent",
+        "type": "checkbox",
+        "label": "Cardiac involvement present",
+        "required": true
+      },
+      {
+        "key": "laboratoryValuesEligibleRange",
+        "type": "checkbox",
+        "label": "Laboratory values within eligible range",
+        "required": true
+      },
+      {
+        "key": "bloodPressureEligibleRange",
+        "type": "checkbox",
+        "label": "Blood pressure within eligible range",
+        "required": true
+      },
+      {
+        "key": "sixMinuteWalkTestResult",
+        "type": "checkbox",
+        "label": "6-Minute Walk Test result between 30 and 550 meters",
+        "required": true
+      },
+      {
+        "key": "contraceptionUsed",
+        "type": "checkbox",
+        "label": "Contraception used (if applicable)",
+        "required": true
+      },
+      {
+        "key": "informedConsentSigned",
+        "type": "checkbox",
+        "label": "Informed consent signed",
+        "required": true
+      }
+    ]
+  },
+  "exclusion_criteria": {
+    "id": "exclusion-criteria",
+    "title": "Exclusion Criteria",
+    "layout": "one-column",
+    "fields": [
+      {
+        "key": "nonAlAmyloidosis",
+        "type": "checkbox",
+        "label": "Non-AL Amyloidosis diagnosed",
+        "required": true
+      },
+      {
+        "key": "abnormalNtProBNP",
+        "type": "checkbox",
+        "label": "Abnormal NT-proBNP level",
+        "required": true
+      },
+      {
+        "key": "multipleMyeloma",
+        "type": "checkbox",
+        "label": "Multiple myeloma present",
+        "required": true
+      },
+      {
+        "key": "transplantationPlanned",
+        "type": "checkbox",
+        "label": "Transplantation planned",
+        "required": true
+      },
+      {
+        "key": "severeCardiacDisease",
+        "type": "checkbox",
+        "label": "Severe cardiac disease present",
+        "required": true
+      },
+      {
+        "key": "activeInfection",
+        "type": "checkbox",
+        "label": "Active infection (HIV, Hepatitis B or C)",
+        "required": true
+      },
+      {
+        "key": "pregnancyOrBreastfeeding",
+        "type": "checkbox",
+        "label": "Pregnancy or breastfeeding",
+        "required": true
+      },
+      {
+        "key": "priorConflictingTreatment",
+        "type": "checkbox",
+        "label": "Prior conflicting treatment",
+        "required": true
+      },
+      {
+        "key": "highRiskMedicalCondition",
+        "type": "checkbox",
+        "label": "High risk medical condition present",
+        "required": true
+      }
+    ]
+  },
+  "laboratory": {
+    "id": "laboratory-evaluations",
+    "title": "Laboratory Evaluations",
+    "layout": "two-column",
+    "fields": [
+      {
+        "key": "hemoglobin",
+        "type": "number",
+        "label": "Hemoglobin",
+        "required": true
+      },
+      {
+        "key": "platelets",
+        "type": "number",
+        "label": "Platelets",
+        "required": true
+      },
+      {
+        "key": "creatinine",
+        "type": "number",
+        "label": "Creatinine",
+        "required": true
+      },
+      {
+        "key": "glucose",
+        "type": "number",
+        "label": "Glucose",
+        "required": true
+      },
+      {
+        "key": "ntProBNP",
+        "type": "number",
+        "label": "NT-proBNP",
+        "required": true
+      },
+      {
+        "key": "troponin",
+        "type": "number",
+        "label": "Troponin",
+        "required": true
+      },
+      {
+        "key": "alt",
+        "type": "number",
+        "label": "ALT (Alanine Aminotransferase)",
+        "required": true
+      },
+      {
+        "key": "ast",
+        "type": "number",
+        "label": "AST (Aspartate Aminotransferase)",
+        "required": true
+      },
+      {
+        "key": "bilirubin",
+        "type": "number",
+        "label": "Bilirubin",
+        "required": true
+      },
+      {
+        "key": "urinalysis",
+        "type": "text",
+        "label": "Urinalysis",
+        "required": true
+      }
+    ]
+  },
+  "vital_signs": {
+    "id": "vital-signs",
+    "title": "Vital Signs",
+    "layout": "two-column",
+    "fields": [
+      {
+        "key": "systolicBloodPressure",
+        "type": "number",
+        "label": "Systolic Blood Pressure",
+        "required": true
+      },
+      {
+        "key": "diastolicBloodPressure",
+        "type": "number",
+        "label": "Diastolic Blood Pressure",
+        "required": true
+      },
+      {
+        "key": "heartRate",
+        "type": "number",
+        "label": "Heart Rate",
+        "required": true
+      },
+      {
+        "key": "respiratoryRate",
+        "type": "number",
+        "label": "Respiratory Rate",
+        "required": true
+      },
+      {
+        "key": "temperature",
+        "type": "number",
+        "label": "Temperature",
+        "required": true
+      },
+      {
+        "key": "weight",
+        "type": "number",
+        "label": "Weight",
+        "required": true
+      }
+    ]
+  },
+  "ecg": {
+    "id": "ecg",
+    "title": "ECG",
+    "layout": "one-column",
+    "fields": [
+      {
+        "key": "ecgDate",
+        "type": "date",
+        "label": "ECG Date",
+        "required": true
+      },
+      {
+        "key": "ecgResult",
+        "type": "select",
+        "label": "ECG Result",
+        "required": true,
+        "options": [
+          {
+            "value": "normal",
+            "label": "Normal"
+          },
+          {
+            "value": "abnormal",
+            "label": "Abnormal"
+          }
+        ]
+      },
+      {
+        "key": "abnormalityDetected",
+        "type": "text",
+        "label": "Abnormality Detected",
+        "required": false
+      }
+    ]
+  },
+  "echocardiography": {
+    "id": "echocardiography",
+    "title": "Echocardiography",
+    "layout": "two-column",
+    "fields": [
+      {
+        "key": "ejectionFraction",
+        "type": "number",
+        "label": "Ejection Fraction (%)",
+        "required": true
+      },
+      {
+        "key": "ventricularWallThickness",
+        "type": "number",
+        "label": "Ventricular Wall Thickness (mm)",
+        "required": true
+      },
+      {
+        "key": "cardiacAssessment",
+        "type": "select",
+        "label": "Cardiac Assessment",
+        "required": true,
+        "options": [
+          {
+            "value": "normal",
+            "label": "Normal"
+          },
+          {
+            "value": "mildly-abnormal",
+            "label": "Mildly Abnormal"
+          },
+          {
+            "value": "moderately-abnormal",
+            "label": "Moderately Abnormal"
+          },
+          {
+            "value": "severely-abnormal",
+            "label": "Severely Abnormal"
+          }
+        ]
+      }
+    ]
+  },
+  "six_mwt": {
+    "id": "six-mwt",
+    "title": "6-Minute Walk Test",
+    "layout": "one-column",
+    "fields": [
+      {
+        "key": "walkDistance",
+        "type": "number",
+        "label": "Walk Distance (meters)",
+        "required": true
+      },
+      {
+        "key": "testDate",
+        "type": "date",
+        "label": "Test Date",
+        "required": true
+      },
+      {
+        "key": "patientCondition",
+        "type": "select",
+        "label": "Patient Condition",
+        "required": true,
+        "options": [
+          {
+            "value": "stable",
+            "label": "Stable"
+          },
+          {
+            "value": "unstable",
+            "label": "Unstable"
+          },
+          {
+            "value": "test-not-completed",
+            "label": "Test Not Completed"
+          }
+        ]
+      }
+    ]
+  },
+  "questionnaire": {
+    "id": "patient-questionnaires",
+    "title": "Patient Questionnaires",
+    "layout": "one-column",
+    "fields": [
+      {
+        "key": "sf36Completed",
+        "type": "select",
+        "label": "SF-36 Completed",
+        "required": true,
+        "options": [
+          {
+            "value": "yes",
+            "label": "Yes"
+          },
+          {
+            "value": "no",
+            "label": "No"
+          },
+          {
+            "value": "not-applicable",
+            "label": "Not Applicable"
+          }
+        ]
+      },
+      {
+        "key": "kccqCompleted",
+        "type": "select",
+        "label": "KCCQ Completed",
+        "required": true,
+        "options": [
+          {
+            "value": "yes",
+            "label": "Yes"
+          },
+          {
+            "value": "no",
+            "label": "No"
+          },
+          {
+            "value": "not-applicable",
+            "label": "Not Applicable"
+          }
+        ]
+      },
+      {
+        "key": "factGogNtxCompleted",
+        "type": "select",
+        "label": "FACT-GOG NTX Completed",
+        "required": true,
+        "options": [
+          {
+            "value": "yes",
+            "label": "Yes"
+          },
+          {
+            "value": "no",
+            "label": "No"
+          },
+          {
+            "value": "not-applicable",
+            "label": "Not Applicable"
+          }
+        ]
+      }
+    ]
+  },
+  "drug_administration": {
+    "id": "drug-administration",
+    "title": "Drug Administration",
+    "layout": "two-column",
+    "fields": [
+      {
+        "key": "doseAmount",
+        "type": "number",
+        "label": "Dose Amount",
+        "required": true
+      },
+      {
+        "key": "doseUnit",
+        "type": "select",
+        "label": "Dose Unit",
+        "required": true,
+        "options": [
+          {
+            "value": "mg/kg",
+            "label": "mg/kg"
+          }
+        ]
+      },
+      {
+        "key": "infusionStartTime",
+        "type": "text",
+        "label": "Infusion Start Time",
+        "required": true
+      },
+      {
+        "key": "infusionEndTime",
+        "type": "text",
+        "label": "Infusion End Time",
+        "required": true
+      },
+      {
+        "key": "premedicationGiven",
+        "type": "checkbox",
+        "label": "Premedication Given",
+        "required": true
+      },
+      {
+        "key": "infusionReactionsObserved",
+        "type": "checkbox",
+        "label": "Infusion Reactions Observed",
+        "required": true
+      }
+    ]
+  },
+  "adverse_event": {
+    "id": "adverse-event",
+    "title": "Adverse Event",
+    "layout": "one-column",
+    "fields": [
+      {
+        "key": "eventName",
+        "type": "text",
+        "label": "Event Name",
+        "required": true
+      },
+      {
+        "key": "meddraTermCode",
+        "type": "text",
+        "label": "MedDRA Term Code",
+        "required": true
+      },
+      {
+        "key": "severity",
+        "type": "select",
+        "label": "Severity",
+        "required": true,
+        "options": [
+          {
+            "value": "Grade 1",
+            "label": "Grade 1"
+          },
+          {
+            "value": "Grade 2",
+            "label": "Grade 2"
+          },
+          {
+            "value": "Grade 3",
+            "label": "Grade 3"
+          },
+          {
+            "value": "Grade 4",
+            "label": "Grade 4"
+          },
+          {
+            "value": "Grade 5",
+            "label": "Grade 5"
+          }
+        ]
+      },
+      {
+        "key": "seriousAdverseEvent",
+        "type": "checkbox",
+        "label": "Serious Adverse Event",
+        "required": true
+      },
+      {
+        "key": "startDate",
+        "type": "date",
+        "label": "Start Date",
+        "required": true
+      },
+      {
+        "key": "endDate",
+        "type": "date",
+        "label": "End Date",
+        "required": false
+      },
+      {
+        "key": "relationToTreatment",
+        "type": "select",
+        "label": "Relation to Treatment",
+        "required": true,
+        "options": [
+          {
+            "value": "Related",
+            "label": "Related"
+          },
+          {
+            "value": "Not Related",
+            "label": "Not Related"
+          },
+          {
+            "value": "Possibly Related",
+            "label": "Possibly Related"
+          }
+        ]
+      },
+      {
+        "key": "actionTaken",
+        "type": "select",
+        "label": "Action Taken",
+        "required": true,
+        "options": [
+          {
+            "value": "None",
+            "label": "None"
+          },
+          {
+            "value": "Dose Reduction",
+            "label": "Dose Reduction"
+          },
+          {
+            "value": "Discontinuation",
+            "label": "Discontinuation"
+          }
+        ]
+      },
+      {
+        "key": "outcome",
+        "type": "select",
+        "label": "Outcome",
+        "required": true,
+        "options": [
+          {
+            "value": "Resolved",
+            "label": "Resolved"
+          },
+          {
+            "value": "Ongoing",
+            "label": "Ongoing"
+          },
+          {
+            "value": "Fatal",
+            "label": "Fatal"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "subject_selection": {
+    "id": "subject-selection",
+    "title": "Subject Selection",
+    "layout": "one-column",
+    "fields": [
+      {
+        "key": "age",
+        "type": "number",
+        "label": "Age (≥ 18 years)",
+        "required": true
+      },
+      {
+        "key": "firstDiagnosis",
+        "type": "checkbox",
+        "label": "First diagnosis of AL amyloidosis",
+        "required": true
+      },
+      {
+        "key": "confirmedDiagnosis",
+        "type": "checkbox",
+        "label": "Confirmed diagnosis (biopsy, microscopy, or other methods)",
+        "required": true
+      },
+      {
+        "key": "evidenceCardiacInvolvement",
+        "type": "checkbox",
+        "label": "Evidence of cardiac involvement",
+        "required": true
+      },
+      {
+        "key": "laboratoryParameters",
+        "type": "checkbox",
+        "label": "Relevant laboratory parameters (hemoglobin, platelets, liver and kidney function)",
+        "required": true
+      },
+      {
+        "key": "bloodPressure",
+        "type": "checkbox",
+        "label": "Blood pressure within acceptable range",
+        "required": true
+      },
+      {
+        "key": "sixMWTResult",
+        "type": "number",
+        "label": "6MWT result (30–550 meters)",
+        "required": true
+      },
+      {
+        "key": "useOfContraception",
+        "type": "checkbox",
+        "label": "Use of contraception (for men and women of childbearing age)",
+        "required": true
+      },
+      {
+        "key": "informedConsent",
+        "type": "checkbox",
+        "label": "Signed informed consent",
+        "required": true
+      },
+      {
+        "key": "otherTypesAmyloidosis",
+        "type": "checkbox",
+        "label": "Other types of amyloidosis (not AL)",
+        "required": true
+      },
+      {
+        "key": "ntProBNPLevel",
+        "type": "checkbox",
+        "label": "Inappropriate NT-proBNP level",
+        "required": true
+      },
+      {
+        "key": "multipleMyeloma",
+        "type": "checkbox",
+        "label": "Multiple myeloma",
+        "required": true
+      },
+      {
+        "key": "scheduledTransplantation",
+        "type": "checkbox",
+        "label": "Scheduled organ transplantation",
+        "required": true
+      },
+      {
+        "key": "seriousHeartDiseases",
+        "type": "checkbox",
+        "label": "Serious heart diseases",
+        "required": true
+      },
+      {
+        "key": "activeInfections",
+        "type": "checkbox",
+        "label": "Active infections (HIV, hepatitis B/C)",
+        "required": true
+      },
+      {
+        "key": "pregnancyBreastfeeding",
+        "type": "checkbox",
+        "label": "Pregnancy or breastfeeding",
+        "required": true
+      },
+      {
+        "key": "priorTreatment",
+        "type": "checkbox",
+        "label": "Prior treatment affecting study results",
+        "required": true
+      },
+      {
+        "key": "otherMedicalConditions",
+        "type": "checkbox",
+        "label": "Other medical conditions that increase risk to the patient",
+        "required": true
+      }
+    ]
+  },
+  "study_visits": {
+    "id": "study-visits",
+    "title": "Study Visits",
+    "layout": "one-column",
+    "fields": [
+      {
+        "key": "detailedMedicalHistory",
+        "type": "text",
+        "label": "Detailed Medical History",
+        "required": true
+      },
+      {
+        "key": "laboratoryAnalyses",
+        "type": "text",
+        "label": "Laboratory Analyses",
+        "required": true
+      },
+      {
+        "key": "ecg",
+        "type": "text",
+        "label": "ECG",
+        "required": true
+      },
+      {
+        "key": "echocardiography",
+        "type": "text",
+        "label": "Echocardiography",
+        "required": true
+      },
+      {
+        "key": "sixMWT",
+        "type": "text",
+        "label": "6MWT",
+        "required": true
+      },
+      {
+        "key": "questionnaires",
+        "type": "text",
+        "label": "Questionnaires",
+        "required": true
+      },
+      {
+        "key": "regularMonitoringActivities",
+        "type": "text",
+        "label": "Regular Monitoring Activities",
+        "required": true
+      },
+      {
+        "key": "overallAssessments",
+        "type": "text",
+        "label": "Overall Assessments",
+        "required": true
+      },
+      {
+        "key": "safetyMonitoring",
+        "type": "text",
+        "label": "Safety Monitoring",
+        "required": true
+      }
+    ]
+  },
+  "laboratory_evaluations": {
+    "id": "laboratory-evaluations",
+    "title": "Laboratory Evaluations",
+    "layout": "two-column",
+    "fields": [
+      {
+        "key": "hemoglobin",
+        "type": "number",
+        "label": "Hemoglobin (Hb)",
+        "required": true
+      },
+      {
+        "key": "platelets",
+        "type": "number",
+        "label": "Platelets",
+        "required": true
+      },
+      {
+        "key": "creatinine",
+        "type": "number",
+        "label": "Creatinine",
+        "required": true
+      },
+      {
+        "key": "glucose",
+        "type": "number",
+        "label": "Glucose",
+        "required": true
+      },
+      {
+        "key": "ntProBnp",
+        "type": "number",
+        "label": "NT-proBNP",
+        "required": true
+      },
+      {
+        "key": "troponin",
+        "type": "number",
+        "label": "Troponin (cTnI/cTnT)",
+        "required": true
+      },
+      {
+        "key": "alanineAminotransferase",
+        "type": "number",
+        "label": "Alanine aminotransferase (ALT)",
+        "required": true
+      },
+      {
+        "key": "aspartateAminotransferase",
+        "type": "number",
+        "label": "Aspartate aminotransferase (AST)",
+        "required": true
+      },
+      {
+        "key": "bilirubin",
+        "type": "number",
+        "label": "Bilirubin",
+        "required": true
+      },
+      {
+        "key": "urinalysis",
+        "type": "text",
+        "label": "Urinalysis (UA)",
+        "required": true,
+        "placeholder": "Dipstick"
+      }
+    ]
+  },
+  "vital_signs": {
+    "id": "vital-signs",
+    "title": "Vital Signs",
+    "layout": "two-column",
+    "fields": [
+      {
+        "key": "bloodPressureSystolic",
+        "type": "number",
+        "label": "Blood Pressure (Systolic)",
+        "required": true
+      },
+      {
+        "key": "bloodPressureDiastolic",
+        "type": "number",
+        "label": "Blood Pressure (Diastolic)",
+        "required": true
+      },
+      {
+        "key": "heartRate",
+        "type": "number",
+        "label": "Heart Rate",
+        "required": true
+      },
+      {
+        "key": "bodyTemperature",
+        "type": "number",
+        "label": "Body Temperature",
+        "required": true
+      },
+      {
+        "key": "respirationRate",
+        "type": "number",
+        "label": "Respiration Rate",
+        "required": true
+      },
+      {
+        "key": "bodyWeight",
+        "type": "number",
+        "label": "Body Weight",
+        "required": true
+      }
+    ]
+  },
+  "patient_reported_outcomes": {
+    "id": "patient-reported-outcomes",
+    "title": "Patient-Reported Outcomes",
+    "layout": "one-column",
+    "fields": [
+      {
+        "key": "questionnairesOrder",
+        "type": "text",
+        "label": "Questionnaires to be performed first",
+        "required": true,
+        "placeholder": "SF-36, KCCQ, FACT-GOG NTX"
+      }
+    ]
+  },
+  "form_6_minute_walk_test_6mwt": {
+    "id": "form-6-minute-walk-test-6mwt",
+    "title": "6-Minute Walk Test (6MWT)",
+    "layout": "two-column",
+    "fields": [
+      {
+        "key": "distanceMeters",
+        "type": "number",
+        "label": "Distance (meters)",
+        "required": true,
+        "placeholder": "Enter distance in meters"
+      }
+    ]
+  },
+  "drug_administration": {
+    "id": "drug-administration",
+    "title": "Drug Administration",
+    "layout": "two-column",
+    "fields": [
+      {
+        "key": "drugDose",
+        "type": "number",
+        "label": "Drug Dose (mg/kg)",
+        "required": true
+      },
+      {
+        "key": "startTime",
+        "type": "text",
+        "label": "Start Time of Infusion",
+        "required": true,
+        "placeholder": "HH:MM"
+      },
+      {
+        "key": "endTime",
+        "type": "text",
+        "label": "End Time of Infusion",
+        "required": true,
+        "placeholder": "HH:MM"
+      },
+      {
+        "key": "premedication",
+        "type": "checkbox",
+        "label": "Premedication (Yes/No)",
+        "required": false
+      },
+      {
+        "key": "infusionReaction",
+        "type": "checkbox",
+        "label": "Infusion Reaction (Yes/No)",
+        "required": false
+      },
+      {
+        "key": "interruptionOfInfusion",
+        "type": "checkbox",
+        "label": "Interruption of Infusion (Yes/No)",
+        "required": false
+      }
+    ]
+  },
+  "adverse_events_aesae": {
+    "id": "adverse-events-aesae",
+    "title": "Adverse Events (AE/SAE)",
+    "layout": "one-column",
+    "fields": [
+      {
+        "key": "descriptionOfAdverseEvent",
+        "type": "text",
+        "label": "Description of Adverse Event (MedDRA term)",
+        "required": true
+      },
+      {
+        "key": "startEndDate",
+        "type": "date",
+        "label": "Start/End Date",
+        "required": true
+      },
+      {
+        "key": "severity",
+        "type": "number",
+        "label": "Severity (Grade 1-5)",
+        "required": true
+      },
+      {
+        "key": "relationshipToTreatment",
+        "type": "select",
+        "label": "Relationship to treatment (Related/Not Related/Possibly)",
+        "required": true,
+        "options": [
+          {
+            "value": "related",
+            "label": "Related"
+          },
+          {
+            "value": "not_related",
+            "label": "Not Related"
+          },
+          {
+            "value": "possibly",
+            "label": "Possibly"
+          }
+        ]
+      }
+    ]
+  }
+}
