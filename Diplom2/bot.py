@@ -18,7 +18,7 @@ from generator import generate_all_sections
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-BOT_TOKEN = "8706659324:AAFGH2fFyFOQlp-nQmt-GzVoy8KlVUV6CwU"
+BOT_TOKEN = "YOUR_BOT_TOKEN"
 
 # Зберігаємо дані для кожного користувача (поки не надійде новий PDF)
 user_data_store = {}
